@@ -202,7 +202,7 @@ def get_validation_rules(address):
     postal_code_matchers = []
     if "postal_code" in allowed_fields:
         if "zip" in country_data:
-            postal_code_matchers.append(re.compile("^" + country_data["zip"] + "$"))
+            postal_code_matchers.append(re.compile(f"^(?:{country_data['zip']})$"))
     postal_code_examples = []
     if "zipex" in country_data:
         postal_code_examples = country_data["zipex"].split(",")

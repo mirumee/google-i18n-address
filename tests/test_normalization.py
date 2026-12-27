@@ -43,10 +43,29 @@ from i18naddress import (
         ),
         (
             {
+                "country_code": "CR",
+                "country_area": "San José",
+                "city": "San José",
+                "postal_code": "101010",
+                "street_address": "...",
+            },
+            {"postal_code": "invalid"},
+        ),
+        (
+            {
                 "country_code": "DE",
                 "city": "Berlin",
                 "postal_code": "77-777",
                 "street_address": "...",
+            },
+            {"postal_code": "invalid"},
+        ),
+        (
+            {
+                "country_code": "GB",
+                "city": "London",
+                "postal_code": "SW1A 0AAA",
+                "street_address": "Westminster",
             },
             {"postal_code": "invalid"},
         ),
