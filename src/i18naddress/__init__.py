@@ -178,7 +178,7 @@ def _load_country_data(country_code):
     country_data = database["ZZ"]
     if country_code:
         country_code = country_code.upper()
-        if country_code.lower() == "zz":
+        if len(country_code) != 2 or country_code == "ZZ":
             raise ValueError(f"{country_code!r} is not a valid country code")
         database = load_validation_data(country_code.lower())
         country_data.update(database[country_code])
