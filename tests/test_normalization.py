@@ -78,6 +78,7 @@ from i18naddress import (
             },
             {"postal_code": "invalid"},
         ),
+        ({"country_code": "all"}, {"country_code": "invalid"}),
         ({"country_code": "XX"}, {"country_code": "invalid"}),
         ({"country_code": "ZZ"}, {"country_code": "invalid"}),
     ],
